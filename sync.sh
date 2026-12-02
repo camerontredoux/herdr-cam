@@ -2,6 +2,7 @@
 # Copies the live cam into this repo, so you can commit it:
 # - mods/cam and mods/cam-menu, without the files Herdr writes into a mod folder
 # - layouts/cam.json, without the Harbor block (Harbor is a separate mod, not shipped here)
+# - themes/cutie-pro.json, the color theme
 # - keys.cam.json: the cam bindings from keys.json, without Harbor's
 # Set HERDR_HOME if Herdr's folder is not ~/.config/herdr-app. Needs rsync and python3.
 set -euo pipefail
@@ -13,6 +14,8 @@ for mod in cam cam-menu; do
     "$src/mods/$mod/" "$repo/mods/$mod/"
 done
 cp "$src/layouts/cam.svg" "$repo/layouts/cam.svg"
+mkdir -p "$repo/themes"
+cp "$src/themes/cutie-pro.json" "$repo/themes/cutie-pro.json"
 
 python3 -I - "$src" "$repo" <<'EOF'
 import json, sys

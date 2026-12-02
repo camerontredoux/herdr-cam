@@ -35,6 +35,12 @@ Herdr reads mods and layouts from `~/.config/herdr-app`. There's no install comm
    cp layouts/cam.json layouts/cam.svg ~/.config/herdr-app/layouts/
    ```
 
+   Optionally, copy the Cutie Pro color theme too. Choose it in settings (`cmd-,`) afterwards.
+
+   ```sh
+   cp themes/cutie-pro.json ~/.config/herdr-app/themes/
+   ```
+
 3. Add the key bindings. Merge each section of `keys.cam.json` (`global`, `mod:cam` and `layout:cam`) into your `~/.config/herdr-app/keys.json`. Check for keys you already use first. The `global` section rebinds `cmd-q`, `cmd-w`, `cmd-p`, `cmd-e`, `cmd-h` and others.
 
 4. Check that the mod loads:
@@ -79,7 +85,7 @@ Without the file, `cmd-h` does nothing.
 
 Pull the repo and copy the folders again (step 2). Herdr reloads the mod as soon as the files change.
 
-If you change cam in your Herdr folder, `./sync.sh` copies the mods, the layout and the cam key bindings back into this repo so you can commit them. Set `HERDR_HOME` if Herdr's folder is not `~/.config/herdr-app`.
+If you change cam in your Herdr folder, `./sync.sh` copies the mods, the layout, the Cutie Pro theme and the cam key bindings back into this repo so you can commit them. Set `HERDR_HOME` if Herdr's folder is not `~/.config/herdr-app`.
 
 ## Licence
 
